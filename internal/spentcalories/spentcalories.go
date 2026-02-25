@@ -99,6 +99,3 @@ func TrainingInfo(data string, weight, height float64) (string, error) {
 	}
 	return "", errors.New("неизвестный тип тренировки")
 }
-func main() {
-	fmt.Println("hello")
-}
